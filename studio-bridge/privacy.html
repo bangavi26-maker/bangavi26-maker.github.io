@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Studio Bridge · 개인정보처리방침</title>
+<meta name="description" content="Studio Bridge가 Google 및 YouTube 데이터를 조회하고 저장하는 방법과 연결을 해제하거나 자료를 삭제하는 방법입니다.">
+<link rel="canonical" href="https://bangavi26-maker.github.io/studio-bridge/privacy.html">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header><div class="wrap top"><a class="brand" href="./"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" aria-hidden="true" viewBox="0 0 256 256">
+<defs><linearGradient id="b" x1=".1" y1="0" x2=".87" y2="1"><stop stop-color="#8180ff"/><stop offset="1" stop-color="#4634cb"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#defaff"/><stop offset="1" stop-color="#9fe0ff"/></linearGradient></defs>
+<rect width="34" height="34" aria-hidden="true" rx="58" fill="url(#b)"/>
+<path d="M50 146 116 108Q128 101 140 108L206 146Q218 153 206 160L140 199Q128 206 116 199L50 160Q38 153 50 146" fill="url(#f)"/>
+<path d="M50 107 116 69Q128 62 140 69L206 107Q218 114 206 121L140 160Q128 167 116 160L50 121Q38 114 50 107" fill="#6254e8"/>
+<path d="M50 87 116 49Q128 42 140 49L206 87Q218 94 206 101L140 140Q128 147 116 140L50 101Q38 94 50 87" fill="white"/>
+<path d="M94 98Q87 94 94 90L121 74Q128 70 135 74L162 90Q169 94 162 98L135 114Q128 118 121 114Z" fill="#6c61ed"/>
+</svg>Studio Bridge</a><nav aria-label="주요 메뉴"><a href="./">앱 소개</a><a href="privacy.html" aria-current="page">개인정보처리방침</a><a href="terms.html">이용약관</a></nav></div></header>
+<main class="wrap" id="main"><article><div class="kicker">Studio Bridge</div><h1>개인정보처리방침</h1><p class="date">시행일 2026년 12월 30일</p>
+<p class="lead">Studio Bridge는 제작자가 직접 운영하는 채널의 성과를 확인하기 위한 개인용 앱입니다. Google 연결은 선택 사항입니다.</p>
+<h2>어떤 정보를 가져오나요?</h2>
+<p>채널을 연결하면 Google OAuth를 통해 두 가지 읽기 권한을 요청합니다. 로그인과 동의는 Google 화면에서 이루어집니다. 앱은 Google 계정 비밀번호를 받지 않습니다.</p>
+<ul><li><strong>YouTube 계정 보기</strong> 권한으로 채널 ID와 핸들의 일치 여부를 확인하고 구독자 수, 영상 ID와 제목 등 채널·영상 정보를 조회합니다.</li>
+<li><strong>YouTube 분석 보고서 조회</strong> 권한으로 조회수와 유효 조회수, 시청 시간, 평균 시청 지속 시간과 조회율, 구독자 증감, 좋아요 및 댓글 수 등 집계 지표를 가져옵니다.</li></ul>
+<p>수익 정보, 개별 시청자의 신원, 댓글 본문은 요청하지 않습니다. 영상 게시나 채널 변경 권한도 요청하지 않습니다.</p>
+<h2>어떻게 사용하고 공유하나요?</h2>
+<p>앱은 YouTube API 서비스를 사용해 연결 시점과 자동·수동 갱신 시점에 자료를 조회합니다. 채널 확인, 기간별 비교, 상위 영상 목록, 아침 브리핑, 사용자가 요청한 실적 답변에 사용합니다. 소재 제안을 요청하면 상위 영상 제목 최대 세 개와 저장한 제작 기준을 맥 내장 모델에서 처리합니다. 외부 AI 서비스에 전송하거나 범용 AI 모델 학습에 사용하지 않습니다.</p>
+<p>Google 인증과 YouTube 자료 조회를 위해 필요한 요청을 Google에 보냅니다. 사용자가 연결한 내부망 브라우저에서도 보고서와 브리핑을 확인할 수 있습니다. 내부망 연결은 HTTP를 사용하므로 신뢰하는 네트워크와 기기에서만 이용하세요. Google 데이터를 판매하거나 광고에 사용하지 않으며 이 공개 사이트나 GitHub 저장소에 게시하지 않습니다.</p>
+<h2>어디에 얼마나 보관하나요?</h2>
+<p>OAuth 클라이언트 설정과 보호 키는 맥 키체인에 저장합니다. 채널별 갱신 토큰은 암호화해 맥에 저장하며 연결된 브라우저에는 전달하지 않습니다. 보고서, 제목, 대화는 맥의 로컬 데이터베이스에 저장됩니다. 내부망 브라우저는 기기 연결 유지를 위한 세션 쿠키를 사용하며 유효기간은 최대 24시간입니다.</p>
+<p>자동 조회 보고서는 갱신할 때 교체하며 마지막 조회 후 29일이 지나면 앱의 다음 정리 시 삭제합니다. 브리핑은 최근 7건, 대화는 최근 40쌍까지 보관합니다. 직접 가져온 CSV 분석 자료는 교체하거나 지울 때까지 유지하며 가져온 원본 파일은 별도로 복사하지 않습니다.</p>
+<h2 id="remove">연결 해제와 데이터 삭제</h2>
+<ol><li>맥 앱의 ‘유튜브 분석’에서 채널을 선택한 뒤 ‘연결 관리’에서 ‘연결 해제’를 누르면 해당 채널의 저장된 갱신 토큰과 보고서, 관련 실적 답변 및 브리핑의 YouTube 요약을 정리합니다. CSV 자료는 ‘자료 지우기’로 삭제합니다.</li>
+<li>Google 측 승인도 철회하려면 <a href="https://myaccount.google.com/connections">Google 계정의 연결 관리</a> 또는 <a href="https://security.google.com/settings/security/permissions">Google 보안 설정</a>에서 Studio Bridge의 액세스 권한을 삭제하세요. 같은 Google 계정으로 연결한 다른 채널에 영향을 줄 수 있습니다.</li>
+<li>모든 채널을 해제한 뒤 맥의 ‘연결 관리’에서 ‘설정 삭제’를 선택하면 키체인의 공통 설정도 지울 수 있습니다. 직접 만든 작업과 메모, 별도로 보관한 파일은 사용자가 따로 삭제합니다.</li></ol>
+<h2>관련 정책과 문의</h2>
+<p>Google API에서 받은 정보의 사용과 다른 앱으로의 전송에는 제한적 사용 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>이 적용됩니다. Google의 데이터 처리 방식은 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>에서 확인하세요.</p>
+<p>이 안내 사이트는 GitHub Pages에서 제공하며 자체 분석 도구나 광고를 사용하지 않습니다. 호스팅 과정에서 IP 주소 등 접속 정보가 처리될 수 있습니다. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a>을 참고하세요.</p>
+<p>문의나 삭제 요청은 Google 동의 화면에 표시되는 사용자 지원 이메일로 보내 주세요. 비밀번호, 인증 코드, 토큰 또는 인증 파일을 보내지 마세요.</p>
+</article></main>
+<footer><div class="wrap end"><strong>Studio Bridge</strong><nav aria-label="하단 메뉴"><a href="./">앱 소개</a><a href="privacy.html" aria-current="page">개인정보처리방침</a><a href="terms.html">이용약관</a></nav></div></footer>
+</body></html>
